@@ -1,0 +1,8 @@
+[
+    {
+        "date": "24-12-2026",
+        "category": "food",
+        "description": "team lunch",
+        "amount": 1700.0
+    }
+]
